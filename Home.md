@@ -1,0 +1,20 @@
+Welcome to the T24TransactTranslation wiki!
+
+The documentation for the tool is a word document in the repository, but is also accessible in this wiki.
+Here is the content index:
+* [The content index](https://github.com/willemgorter/T24TransactTranslation/wiki/Home)
+* [Introduction](https://github.com/willemgorter/T24TransactTranslation/wiki/02.-Introduction)
+* [Common features](https://github.com/willemgorter/T24TransactTranslation/wiki/03.-Common-Features)
+* [Field List (obsolete)](https://github.com/willemgorter/T24TransactTranslation/wiki/04.-Field-List)
+* [User functionality](https://github.com/willemgorter/T24TransactTranslation/wiki/05.-User-functionality)
+* [Reset passwords](https://github.com/willemgorter/T24TransactTranslation/wiki/06.-Reset-Passwords)
+* [Execute OFS](https://github.com/willemgorter/T24TransactTranslation/wiki/07.-Execute-OFS)
+* [EB.LOOKUP maintenance](https://github.com/willemgorter/T24TransactTranslation/wiki/08.-EB.LOOKUP)
+* [UPDATER documentation](https://github.com/willemgorter/T24TransactTranslation/wiki/09.-Documentation-from-UPDATER)
+* [Data Dictionary](https://github.com/willemgorter/T24TransactTranslation/wiki/10.-Data-Dictionary)
+* [Translating helptext](https://github.com/willemgorter/T24TransactTranslation/wiki/11.-Translating-HelpText)
+* [Sample OFSML](https://github.com/willemgorter/T24TransactTranslation/wiki/12.-Sample-OFSML-generation)
+* [EB.USER.ROLE and USER.SMS.GROUP](https://github.com/willemgorter/T24TransactTranslation/wiki/13.-EB.USER.ROLES-and-USER.SMS.GROUPS)
+* [Unauthorised records](https://github.com/willemgorter/T24TransactTranslation/wiki/14.-Retrieve-Unauthorised-records-and-authorise)
+* [Download Data](https://github.com/willemgorter/T24TransactTranslation/wiki/15-Download-T24-Data)
+
